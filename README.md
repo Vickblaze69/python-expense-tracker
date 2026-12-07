@@ -34,7 +34,7 @@ I built this project as part of my journey in learning Python programming.
 3. Run the program:
 
    ```bash
-   python3 expense_tracker.py
+   python expense_tracker.py
    ```
 
 ## What I Learned
